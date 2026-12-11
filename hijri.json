@@ -1,13 +1,13 @@
 {
-  "hijri_day": 29,
-  "hijri_month": 6,
+  "hijri_day": 1,
+  "hijri_month": 7,
   "hijri_year": 1448,
-  "hijri_month_name": "جمادى الآخرة",
-  "day_name": "الخميس",
-  "gregorian_date": "2026-12-10",
-  "gregorian_anchor_date": "2026-11-12",
-  "time_najaf": "15:55:16",
+  "hijri_month_name": "رجب",
+  "day_name": "الجمعة",
+  "gregorian_date": "2026-12-11",
+  "gregorian_anchor_date": "2026-12-11",
+  "time_najaf": "16:37:23",
   "status": "verified",
   "source": "https://www.sistani.org/",
-  "last_updated": "2026-12-10T15:55:16+03:00"
+  "last_updated": "2026-12-11T16:37:23+03:00"
 }
