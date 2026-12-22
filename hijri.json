@@ -1,13 +1,13 @@
 {
-  "hijri_day": 11,
+  "hijri_day": 12,
   "hijri_month": 7,
   "hijri_year": 1448,
   "hijri_month_name": "رجب",
-  "day_name": "الإثنين",
-  "gregorian_date": "2026-12-21",
+  "day_name": "الثلاثاء",
+  "gregorian_date": "2026-12-22",
   "gregorian_anchor_date": "2026-12-11",
-  "time_najaf": "06:54:17",
+  "time_najaf": "08:29:57",
   "status": "verified",
   "source": "https://www.sistani.org/",
-  "last_updated": "2026-12-21T06:54:17+03:00"
+  "last_updated": "2026-12-22T08:29:57+03:00"
 }
